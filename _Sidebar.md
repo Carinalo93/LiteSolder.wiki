@@ -24,7 +24,7 @@
 
 **[x-end stop](x-end-stop)**
 
-**[fixing plates](fixing- plates)**
+**[fixing plates](fixing-plates)**
 
 **[solderpaste](solderpaste)**
 
