@@ -9,11 +9,11 @@ Welcome to the LiteSolder wiki!
 LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlacer-DEV).
 
 **Features**
- * Automatically dispense solderpaste on rectangle and circular PCB pads
+ * automatically dispense solderpaste on rectangle and circular PCB pads
  * GUI has an additional mode for dispensing solderpaste - intuitive operation
- * Motor setup for dispensing mode (and place mode)
- * Calibration of dispense nozzle (measure x/y and measure z)
- * Load .gbr file and automatically produce solderpath on pads with one click
+ * motor setup for dispensing mode (and place mode)
+ * calibration of dispense nozzle (measure x/y and measure z)
+ * load .gbr file and automatically produce solderpath on pads with one click
  * includes pathfinding algorithm
 
 
