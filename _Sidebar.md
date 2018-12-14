@@ -2,13 +2,19 @@
 
 ![https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/Logo.png](https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/Logo.png) 
 
-**[Home Page](https://github.com/Carinalo93/LiteSolder/wiki)**
+# Quicklinks
+
+**[Home](Home)**
 
 **[Installation](Installation)**
 
-**[Hardware Setup and Wiring](setup_tutorial)**
+# Hardware
 
-**[Font Groups](fntgrp)**
+# Software
 
-# Next...
+**[Code](https://github.com/Carinalo93/LiteSolder)**
+
+**[Installation](Installation)**
+
+
 
