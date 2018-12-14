@@ -11,14 +11,17 @@ Welcome to the LiteSolder wiki!
 
 
 LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlacer-DEV).
-Features are:
+
+**Features are:**
  * Dispense solderpaste on rectangle and circular PCB pads
  * ...
- Software includes:
+
+**Software includes:**
  * setup
  * path finding algorithmus
  * ...
-Hardware includes:
+
+**Hardware includes:**
  * mechanical switch to use one motor for two applications (Place and Dispense mode)
  * applicator for dispense nozzle
  * ...
