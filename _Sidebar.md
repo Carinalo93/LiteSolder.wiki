@@ -18,6 +18,20 @@
 
 **[mechanical switch](mechanical-switch)**
 
+**[applicator](applicator)**
+
+**[steppermotor](steppermotor)**
+
+**[x-end stop](x-end-stop)**
+
+**[fixing plates](fixing- plates)**
+
+**[solderpaste](solderpaste)**
+
+**[nozzle](nozzle)**
+
+**[test PCB](test-PCB)**
+
 # Software
 
 **[Software](Software)**
