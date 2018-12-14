@@ -1,1 +1,6 @@
-...
+**mechanical switch mounted**
+
+<img src="https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/mechanical_switch.jpg" width="350" height="525" title="switch">
+
+The housing of the mechanical switch is printed with a Prusa 3D printer. The CAD file is provided [here](link). For the wiring inside we created a PCB which fits exactly in the housing. You can find the eagle file [here](link). Instead of using a PCB you can also wire ist yourself with braids.
+
