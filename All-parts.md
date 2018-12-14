@@ -4,4 +4,8 @@
  * steppermotor  with spindle for dispensing solderpaste
  * x-end stop to expand the distance from machine to CNC frame
  * two fixing plates made of wood to fix applicator and motor
+ * solderpaste
+ * nozzle
+ * test PCB
+
 
