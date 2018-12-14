@@ -6,11 +6,13 @@
 
 **[Home](Home)**
 
+**[All parts](All-parts)**
+
 **[Installation](Installation)**
 
 # Hardware
 
-**[Hardware](Hardware)**
+**[All parts](All-parts)**
 
 **[How to get the parts](How-to-get-the-parts)**
 
