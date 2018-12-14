@@ -1,9 +1,4 @@
 
-[tocstart]: # (toc start)
-
-
-[tocend]: # (toc end)
-
 Welcome to the LiteSolder wiki!
 
 
