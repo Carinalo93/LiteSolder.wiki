@@ -14,7 +14,7 @@
 
 **[How to get the parts](How-to-get-the-parts)**
 
-**[machanical switch](mechanical-switch)**
+**[mechanical switch](mechanical-switch)**
 
 # Software
 
