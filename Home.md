@@ -7,7 +7,8 @@
 Welcome to the LiteSolder wiki!
 
 
-![https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/Logo.png](https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/Logo.png) 
+![https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/Logo.png](https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/Logo.png width="256" height="256") 
+<img src="https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/Logo.png" width="256" height="256" title="Github Logo">
 
 
 LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlacer-DEV).
@@ -28,19 +29,19 @@ LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlace
 
 
 
-Overview
+#Overview
 
  * [How to install LiteSolder](Installation)
  * ...
 
-Code Reference
+#Code Reference
 
  * ...
 
-Font Reference
+**Font Reference**
 
  * ...
  
-Other
+**Other**
 
  * ...
