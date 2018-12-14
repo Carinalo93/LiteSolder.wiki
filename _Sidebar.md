@@ -10,7 +10,13 @@
 
 # Hardware
 
+**[Hardware](Hardware)**
+
+**[How to get the parts](How-to-get-the-parts)**
+
 # Software
+
+**[Software](Software)**
 
 **[Code](https://github.com/Carinalo93/LiteSolder)**
 
