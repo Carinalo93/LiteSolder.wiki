@@ -3,7 +3,7 @@ Welcome to the LiteSolder wiki!
 
 
 <img src="https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/Logo.png" width="410" height="74" title="Logo">
-<img src="https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/litesolder_mounted.jpg" title="LiteSolder mounted">
+<img src="https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/litesolder_mounted.jpg" width="2184" height="456" title="LiteSolder mounted">
 
 
 
