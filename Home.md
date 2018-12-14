@@ -1,0 +1,3 @@
+Welcome to the LiteSolder wiki!
+
+The LiteSolder is an extension to LitePlacer...
