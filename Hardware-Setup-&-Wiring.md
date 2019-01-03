@@ -1,5 +1,5 @@
 --> [LiteSolder Parts](LiteSolder-Parts)
 
---> [Outsourced Items](Outsourced-Items)
+--> [Outsourced Parts](Outsourced-Parts)
 
 --> Step by step setup guide
