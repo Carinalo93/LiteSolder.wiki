@@ -1,4 +1,7 @@
-**Hardware includes:**
+**Overview of all diy-parts**
+--> A List of all parts with links to its .stl and .ipt files.
+
+
  * **[mechanical switch](mechanical-switch)** to use one motor driver for two motors (driver of axis a for place and dispense mode)
  * **[applicator](applicator)** to insert the dispense nozzle
  * **[steppermotor](steppermotor)**  with spindle for dispensing solderpaste
