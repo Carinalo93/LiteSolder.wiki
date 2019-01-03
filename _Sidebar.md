@@ -8,7 +8,7 @@
 
 **[Hardware Setup & Wiring](Hardware-Setup-&-Wiring)**
 
-**[Installation](Installation)**
+**[Installation LiteSolder-Software](Installation)**
 
 # Hardware
 
