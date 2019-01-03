@@ -6,7 +6,7 @@
 
 **[Home](Home)**
 
-**[All parts](All-parts)**
+**[Hardware Setup & Wiring](Hardware-Setup-&-Wiring)**
 
 **[Installation](Installation)**
 
