@@ -1,0 +1,1 @@
+Whats possible with the LiteSolder extension? Where are the limitations and where is it build for.
