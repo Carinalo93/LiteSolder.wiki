@@ -10,35 +10,32 @@
 
 **[Installation LiteSolder Software](Installation-LiteSolder-Software)**
 
+**[Manual](Manual)**
+
 # Hardware
 
-**[All parts](All-parts)**
+**[LiteSolder Parts](LiteSolder-Parts)**
 
-**[How to get the parts](How-to-get-the-parts)**
+**[Outsourced Parts](Outsourced-Parts)**
 
-**[mechanical switch](mechanical-switch)**
-
-**[applicator](applicator)**
-
-**[steppermotor](steppermotor)**
-
-**[x-end stop](x-end-stop)**
-
-**[fixing plates](fixing-plates)**
-
-**[solderpaste](solderpaste)**
-
-**[nozzle](nozzle)**
-
-**[test PCB](test-PCB)**
+**[Setup & Wiring](Hardware-Setup-&-Wiring)**
 
 # Software
 
-**[Software](Software)**
+**[Installation](Installation-LiteSolder-Software)**
 
-**[Code](https://github.com/Carinalo93/LiteSolder)**
+**[Manual](Manual)**
 
-**[Installation](Installation)**
+**[Code Reference](Code-Reference)**
+
+# Solderpaste
+
+**[Where To Buy?](Where-To-Buy?)**
+
+**[Our Recommendation](Our-Recommedation)**
+
+**[Results](Results)**
+
 
 
 
