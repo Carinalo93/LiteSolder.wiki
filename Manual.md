@@ -1,8 +1,7 @@
-## Table of Contents  
+### Table of Contents  
 * [Overview](#Overview)
 * [Setup](#Setup)  
-
-[Step by step instructions for the dispensing process](#Step by step instructions for the dispensing process)
+* [Step by step instructions for the dispensing process](#Step-by-step-instructions-for-the-dispensing-process)
 
 ## Overview
 
