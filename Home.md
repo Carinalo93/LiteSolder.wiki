@@ -4,10 +4,6 @@ Welcome to the LiteSolder wiki!
 
 ![litesolder](https://user-images.githubusercontent.com/44228694/52347222-b629f080-2a21-11e9-8768-c68ef8ff4792.png)
 
-
-<img src="https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/litesolder.jpg" width="350" height="525" title="LiteSolder">
-
-
 LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlacer-DEV).
 
 **Features**
@@ -18,8 +14,9 @@ LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlace
  * Calibration of dispense nozzle for exact results
  * Loads a .gbr file and automatically find pad positions
 
+**How does it look like?**
 
-
+<img src="https://raw.githubusercontent.com/wiki/Carinalo93/LiteSolder/ref/litesolder.jpg" width="350" height="525" title="LiteSolder">
 
 **Overview**
 
