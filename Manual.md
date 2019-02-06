@@ -1,4 +1,4 @@
-**Overview**
+# Overview
 
 To get started with the LiteSolder programm it's useful that you have understand the LitePlacer. All instructions to use the LiteSolder dispense mode are described in this manual. To use the place mode, you have to read the manual on the [LitePlacer Homepage](https://www.liteplacer.com/using-the-machine/).
 
@@ -10,8 +10,11 @@ If you click on the tab "LiteSolder" you can see two different setup cards for b
 
 ![prglitesolder](https://user-images.githubusercontent.com/44228694/52345048-97752b00-2a1c-11e9-98a4-518c0cd685bf.PNG)
 
-**Setup**
 # Setup
 
 After [Hardware Setup & Wiring](Hardware-Setup-&-Wiring) you have to setup the  parameters of the steppermotor. Note that you have to switch the mechanical switch to **dispense** mode and also switched the mode in the programm 
 to prevent errors during the setup.
+
+# Step by step instructions for the dispensing process
+
+is following...
