@@ -20,6 +20,8 @@ LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlace
 
 ## Overview
 
+ * Hardware
+You can find all the parts which are needed for the LiteSolder in the Hardware section. There is also
  * 
  * [How to install LiteSolder](Installation)
  * ...
