@@ -1,3 +1,7 @@
+
+[Overview](# Overview)
+[Setup](# Setup)
+
 # Overview
 
 To get started with the LiteSolder programm it's useful that you have understand the LitePlacer. All instructions to use the LiteSolder dispense mode are described in this manual. To use the place mode, you have to read the manual on the [LitePlacer Homepage](https://www.liteplacer.com/using-the-machine/).
