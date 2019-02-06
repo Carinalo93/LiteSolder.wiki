@@ -30,8 +30,6 @@
 
 # Solderpaste
 
-**[Where To Buy?](Where-To-Buy?)**
-
 **[Our Recommendation](Our-Recommedation)**
 
 **[Results](Results)**
