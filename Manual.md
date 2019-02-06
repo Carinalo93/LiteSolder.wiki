@@ -6,10 +6,11 @@ With "mode select" you can change between place and dispense mode. You can see i
 
 ![prgstart](https://user-images.githubusercontent.com/44228694/52345047-95ab6780-2a1c-11e9-8947-3c57b1a6f098.PNG)
 
-If you click on the tab "LiteSolder" you can see two different setup cards for both modes. Here you can type in the parameters of the steppermotor and they will be saved. In the picture below you can see the GUI with the parameters that we used. Above you can type in the parameters for the solder operation. Here are also some 
+If you click on the tab "LiteSolder" you can see two different setup cards for both modes. Here you can type in the parameters of the steppermotor and they will be saved. In the picture below you can see the GUI with the parameters that we used. Above you can type in the parameters for the solder operation. Here are also some sample parameters but be carefull, you have to do the calibration for your individual system!
 
 ![prglitesolder](https://user-images.githubusercontent.com/44228694/52345048-97752b00-2a1c-11e9-98a4-518c0cd685bf.PNG)
 
 **Setup**
 
-After starting the LiteSolder programm you have to setup the  parameters of the steppermotor.
+After [Hardware Setup & Wiring](Hardware-Setup-&-Wiring) you have to setup the  parameters of the steppermotor. Note that you have to switch the mechanical switch to **dispense** mode and also switched the mode in the programm 
+to prevent errors during the setup.
