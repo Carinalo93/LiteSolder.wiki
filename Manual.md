@@ -20,8 +20,10 @@ If you click on the tab "LiteSolder" you can see two different setup cards for b
 
 After [Hardware Setup & Wiring](Hardware-Setup-&-Wiring) you have to setup the  parameters of the steppermotor. Note that you have to switch the mechanical switch to **dispense mode** and also switched in the programm 
 to prevent errors during the setup. 
-Acceleration and speed have the same value "50" in the sample. They must not be too high, otherwise the spindle would be moved too fast. It's not necessary to move the spindle so fast, because it does not move very far anyway (at most 0.2 mm + 0.001 mm in this example to dispense one amount of solderpaste).
-Microsteps should be on 8, to 
+
+Acceleration and speed have the same value "50" in the sample. They must not be too high, otherwise the spindle would be moved too fast. It's not necessary to move the spindle so fast, because it does not move very far anyway (at most 0.2 mm + 0.001 mm in this example to dispense an amount of solderpaste).
+
+Microsteps should be on 8, to ...
 
 ## Step by step instructions for the dispensing process
 
