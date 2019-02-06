@@ -1,7 +1,8 @@
-### Table of Contents  
+#### Table of Contents  
 * [Overview](#Overview)
 * [Setup](#Setup)  
 * [Step by step instructions for the dispensing process](#Step-by-step-instructions-for-the-dispensing-process)
+* [Good to know](#Good-to-know)
 
 ## Overview
 
@@ -23,3 +24,5 @@ to prevent errors during the setup.
 ## Step by step instructions for the dispensing process
 
 is following...
+
+## Good to know
