@@ -2,9 +2,11 @@
 
 To get started with the LiteSolder programm it's useful that you have understand the LitePlacer. All instructions to use the LiteSolder dispense mode are described in this manual. To use the place mode, you have to read the manual on the [LitePlacer Homepage](https://www.liteplacer.com/using-the-machine/).
 
-With "mode select" you can change between place and dispense mode. You can see it in the picture below in the red circle. By clicking on it, the setup of the motor A (Dispense) or A (Place) will be loaded into the text boxes (red rectangle) on the "Basic Setup" page of the program. 
+With "mode select" you can change between place and dispense mode. You can see it in the picture below in the red circle. By clicking on it, the setup of the motor A (Dispense) or A (Place) will be loaded into the textboxes (red rectangle) on the "Basic Setup" page of the program. It can only be loaded when the machine is connected to the TinyG because the textboxes load the values ​​directly from it.
 
 ![prgstart](https://user-images.githubusercontent.com/44228694/52345047-95ab6780-2a1c-11e9-8947-3c57b1a6f098.PNG)
+
+If you click on the tab "LiteSolder" you can see two different setup cards for both modes. Here you can type in the parameters of the steppermotor and they will be saved.
 
 ![prglitesolder](https://user-images.githubusercontent.com/44228694/52345048-97752b00-2a1c-11e9-98a4-518c0cd685bf.PNG)
 
