@@ -21,8 +21,14 @@ LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlace
 ## Overview
 
  * Hardware
-You can find all the parts which are needed for the LiteSolder in the Hardware section. There is also
- * 
- * [How to install LiteSolder](Installation)
- * ...
+
+You can find all the parts which are needed for the LiteSolder in the Hardware section (3D-printing files and models). There is also a description where you get all outsourced parts (steppermotor, spindle, switch). The Setup & Wiring describes how to assemble the machine.
+
+ * Software
+
+The Software from LitePlacer has been extended with some functions which you can find in the Code Reference. The [Installation](Installation) is also described in the software section. In an extensive Manual all functions and the setup  of the software are described.
+
+ * Solderpaste
+
+...
 
