@@ -21,6 +21,8 @@ If you click on the tab "LiteSolder" you can see two different setup cards for b
 After [Hardware Setup & Wiring](Hardware-Setup-&-Wiring) you have to setup the  parameters of the steppermotor first. Note that you have to switch the mechanical switch to **dispense mode** and also switched in the programm 
 to prevent errors during the setup.
 
+#### motor setup
+
 **Acceleration and speed** have the same value "50" in the example. They must not be too high, otherwise the spindle would be moved too fast. It's not necessary to move the spindle so fast, because it does not move very far anyway (at most 0.2 mm + 0.001 mm in this example to dispense an amount of solderpaste).
 
 **Microsteps** should be on 8, to get the best resolution. Theoretically the smallest possible distance the spindle can move is 0,0004 mm (with a spindle with a slope of 0,635 mm/rev) but the program only accepts values higher than 0,001 mm. The feed can be entered in the textbox "Value" in the "Solder Operations".
@@ -29,8 +31,7 @@ The **step angle** of the steppermotor is 1.8 degree.
 
 **Travel per revolution** is 0,635 mm/rev (slope of spindle).
 
-
-
+#### dispense setup
 
 After you have finished the setup of the motor, there are a few more things you should parameterize in the "Solder Operations". 
 
