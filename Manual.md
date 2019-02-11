@@ -51,7 +51,9 @@ After that you can click (read the whole paragraph before you do that!) on the b
 
 ![calibrate nozzle](https://user-images.githubusercontent.com/44228694/52587186-cbe05100-2e39-11e9-9767-02f6d7ae6ec6.png)
 
-As you can see in the picture, the  flow develops through the nozzle. After that the camera detects the exact position of the last point of solderpaste. For that yout need a good contrast betweeen solderpaste an test PCB (the copper is a very good contrast to solderpaste and is as high as the PCB height we used)
+As you can see in the picture, the  flow develops through the nozzle. After that the camera detects the exact position of the last point of solderpaste. The values "Nozzle Offset X and Y" indicate the difference between the assumed position and the exact position. For the camera detection you need a good contrast betweeen solderpaste and the test PCB (the copper on the test PCB is a very good contrast to solderpaste and has the same height as the PCB height we used for our tests). For the camera detection you need some filters:
+
+
 
 
 ## Step by step instructions for the dispensing process
