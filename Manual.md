@@ -47,11 +47,11 @@ In the **"Calibration"** you can find the parameter "Z-Switch height". You need 
 
 When you click on the button "Measure Z" (with cartridge inserted) you  will be guided through the **z-calibration** using the switch (place that switch on the PCB and jog the nozzle above it with x-y-movements). After that you will get a value in the textbox "Nozzle to PCB". The "Dispense Parameter" "Offset" specifies the distance between the nozzle and the PCB during dispensing. You can change this value to control the soldering process later.
 
-After that you can click (read the whole paragraph before you do that!) on the button "Measure XY" to **calibrate the exact position of the nozzle** to get accurate results. **Make sure you've done the z-calibration before!!!** Otherwise it's possible that the nozzle crashes in the board. Before "Measure XY" works, you have to jog the spindle down until the solderpaste comes out. Do this with small movements (Relative coordinates and A-Axis down with positive values) to prevent timeouts and the complete emptying of the cartridge. Then press "Retract" (0,2 mm for example is a good value) to release the pressure. Clean the nozzle with a cloth. Then click on the button. The machine will dispense 30 points of solderpaste in a 3x10 matrix and another point right of the matrix (picture below shows the process and some parameters). 
+After that you can click (read the whole paragraph before you do that!) on the button "Measure XY" to **calibrate the exact position of the nozzle** to get accurate results. **Make sure you've done the z-calibration before!!!** Otherwise it's possible that the nozzle crashes in the board. Before "Measure XY" works, you have to jog the spindle down until the solderpaste comes out. Do this with small movements (Relative coordinates and A-Axis down with positive values) to prevent timeouts and the complete emptying of the cartridge. Then press "Retract" (0,2 mm for example is a good value) to release the pressure. Clean the nozzle with a cloth. Then click on the button. The machine will dispense points of solderpaste in a matrix and another point right of the matrix (picture below shows the process and some parameters). 
 
 ![calibrate nozzle](https://user-images.githubusercontent.com/44228694/52587186-cbe05100-2e39-11e9-9767-02f6d7ae6ec6.png)
 
-As you can see in the picture, the 
+As you can see in the picture, the  flow develops through the nozzle. After that the camera detects the exact position of the last point of solderpaste. For that yout need a good contrast betweeen solderpaste an test PCB (the copper is a very good contrast to solderpaste and is as high as the PCB height we used)
 
 
 ## Step by step instructions for the dispensing process
@@ -63,3 +63,4 @@ is following...
 * You have to press ENTER when you type in a value to a textbox
 * Jogging can be done with shortcuts or by pressing the buttons at the bottom right (with values ​​entered)
 * Z-Calibration only needs to be done once if the PCB height stays the same
+* copper is a very good contrast to solderpaste when the camera needs to detect it
