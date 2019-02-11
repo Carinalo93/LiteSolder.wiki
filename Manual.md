@@ -45,7 +45,9 @@ In the **"Calibration"** you can find the parameter "Z-Switch height". You need 
 
 ![switching point](https://user-images.githubusercontent.com/44228694/52581386-e9f28500-2e2a-11e9-82a1-55e79beedcc6.png)
 
-When you click on the button "Measure Z" (with cartridge inserted) you  will be guided through the Z-calibration using the switch (place that switch on the PCB and jog the nozzle above it with x-y-movements). After that you will get a value in the textbox "Nozzle to PCB". The "Dispense Parameter" "Offset" specifies the distance between the nozzle and the PCB during dispensing. You can change this value to control the soldering process later.
+When you click on the button "Measure Z" (with cartridge inserted) you  will be guided through the z-calibration using the switch (place that switch on the PCB and jog the nozzle above it with x-y-movements). After that you will get a value in the textbox "Nozzle to PCB". The "Dispense Parameter" "Offset" specifies the distance between the nozzle and the PCB during dispensing. You can change this value to control the soldering process later.
+
+After that you can click on the button "Measure XY" to calibrate the exact position of the nozzle to get accurate results. Make sure you've done the z-calibration before!!! Otherwise it's possible that the nozzle crashes in the board.
 
 ## Step by step instructions for the dispensing process
 
