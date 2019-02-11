@@ -29,6 +29,9 @@ The **step angle** of the steppermotor is 1.8 degree.
 
 **Travel per revolution** is 0,635 mm/rev (slope of spindle).
 
+
+
+
 After you have finished the setup of the motor, there are a few more things you should parameterize in the "Solder Operations". 
 
 In the **"Calibration"** you can find the parameter "Z-Switch height". You need a switch (picture below) with a measured switching point height which makes a "click" when you push it. Type in that measured height in the textbox.
