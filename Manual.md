@@ -30,7 +30,7 @@ to prevent errors during the setup. Note the you have to press ENTER everytime y
 
 **Microsteps** should be on 8, to get the best resolution. Theoretically the smallest possible distance the spindle can move is 0,0004 mm (with a spindle with a slope of 0,635 mm/rev) but the program only accepts values higher than 0,001 mm. The feed can be entered in the textbox "Value" in the "Solder Operations".
 
-The **step angle** of the steppermotor is 1.8 degree.
+The **step angle** of the steppermotor is 1,8 degree.
 
 **Travel per revolution** is 0,635 mm/rev (slope of spindle).
 
@@ -59,14 +59,25 @@ Press "Add" to add a filter and "Copy Here" to save them. When you want to see w
 
 After that you can finally press "Measure XY".
 
-The last calibration step is **"Measure PCB"**. When you click on the button, the camera finds the exact positions of the fiducials you defined in the .pos file of the PCB before.
+The last calibration step is **"Measure PCB"**. When you click on the button, the camera finds the exact positions of the fiducials you defined in the .pos file of the PCB before (on tab "Run Job").
 
 ![fiducials](https://user-images.githubusercontent.com/44228694/52590066-af93e280-2e40-11e9-908e-a89c6c96b951.png)
+
+Now you can use the machine to dispense solderpaste on your PCB pads.
 
 
 ## Step by step instructions for the dispensing process
 
-is following...
+The first step is to fill in the textboxes "Speed", "Value", "Retract" and "Offset". If you need an example you can use our values which are displayed in the "Overview".
+
+* Speed: speed of the spindle
+* Value: distance traveled by the spindle to dispense an amount of solderpaste (> 0,001 mm)
+* Retract: distance traveled by the spindle to build up and reduce pressure (> 0,1 mm)
+* Offset: distance between PCB and nozzle (> 0 mm)
+
+Second step is the calibration described in "Dispense Setup". If you don't need to calibrate you maybe have to press the Retract button once (when the flow is to high). You maybe have to repeat the step "Measure XY" a few times until the flow is constant (vary dispense parameters if needed). 
+
+
 
 ## Good to know
 
@@ -74,3 +85,10 @@ is following...
 * Jogging can be done with shortcuts or by pressing the buttons at the bottom right (with values ​​entered)
 * Z-Calibration only needs to be done once if the PCB height stays the same
 * copper is a very good contrast to solderpaste when the camera needs to detect it
+* How to find optimal dispense parameters: 
+
+when "Offset" is to high the solderpaste sticks to the nozzle and forms a thread, when it's to low the solderpaste is flattened
+
+"Speed" shouldn't be too high
+
+If "Value" is too small the points of solderpaste get to small or disappear and if "Value" is to big the points get too big.
