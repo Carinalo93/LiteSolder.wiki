@@ -68,15 +68,20 @@ Now you can use the machine to dispense solderpaste on your PCB pads.
 
 ## Step by step instructions for the dispensing process
 
-The first step is to fill in the textboxes "Speed", "Value", "Retract" and "Offset". If you need an example you can use our values which are displayed in the "Overview".
+The **first step** is to fill in the textboxes "Speed", "Value", "Retract" and "Offset". If you need an example you can use our values which are displayed in the "Overview".
 
 * Speed: speed of the spindle
 * Value: distance traveled by the spindle to dispense an amount of solderpaste (> 0,001 mm)
 * Retract: distance traveled by the spindle to build up and reduce pressure (> 0,1 mm)
 * Offset: distance between PCB and nozzle (> 0 mm)
 
-Second step is the calibration described in "Dispense Setup". If you don't need to calibrate you maybe have to press the Retract button once (when the flow is to high). You maybe have to repeat the step "Measure XY" a few times until the flow is constant (vary dispense parameters if needed). 
+**Second step** is the calibration described in "Dispense Setup". If you don't need to calibrate you maybe have to press the retract button once (when the flow is to high). You maybe have to repeat the step "Measure XY" a few times until the flow is constant (vary dispense parameters if needed: more information in [Good to know](#Good-to-know)). 
 
+**Third step**: Load .gbr file  with pad positions
+
+**Fourth step**: Press "Dispense"
+
+If you need to stop this process, you only have to press "Stop" (maybe a few times).
 
 
 ## Good to know
@@ -89,6 +94,6 @@ Second step is the calibration described in "Dispense Setup". If you don't need 
 
 when "Offset" is to high the solderpaste sticks to the nozzle and forms a thread, when it's to low the solderpaste is flattened
 
-"Speed" shouldn't be too high
-
 If "Value" is too small the points of solderpaste get to small or disappear and if "Value" is to big the points get too big.
+
+"Speed" shouldn't be too high and a good value for "Retract" is 0,2 mm
