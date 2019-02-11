@@ -22,7 +22,7 @@ After [Hardware Setup & Wiring](Hardware-Setup-&-Wiring) you have to setup the  
 to prevent errors during the setup.
 
 
-### motor setup
+### Motor Setup
 ***
 
 
@@ -35,7 +35,8 @@ The **step angle** of the steppermotor is 1.8 degree.
 **Travel per revolution** is 0,635 mm/rev (slope of spindle).
 
 
-### dispense setup
+### Dispense Setup
+***
 
 
 After you have finished the setup of the motor, there are a few more things you should parameterize in the "Solder Operations". 
