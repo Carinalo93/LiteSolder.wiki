@@ -12,7 +12,7 @@ With "mode select" you can change between place and dispense mode. You can see i
 
 ![prgstart](https://user-images.githubusercontent.com/44228694/52345047-95ab6780-2a1c-11e9-8947-3c57b1a6f098.PNG)
 
-If you click on the tab "LiteSolder" you can see two different setup cards for both modes. Here you can type in the parameters of the steppermotor and they will be saved. In the picture below you can see the GUI with the parameters that we used. Above you can type in the parameters for the solder operation. Here are also some sample parameters but be carefull, you have to do the calibration for your individual system!
+If you click on the tab "LiteSolder" you can see two different setup cards for both modes. Here you can type in the parameters of the steppermotor and they will be saved. In the picture below you can see the GUI with the parameters that we used. Above you can type in the parameters for the solder operation. Here are also some parameters for example but be careful, you have to do the calibration for your individual system!
 
 ![prglitesolder](https://user-images.githubusercontent.com/44228694/52345048-97752b00-2a1c-11e9-98a4-518c0cd685bf.PNG)
 
@@ -21,9 +21,9 @@ If you click on the tab "LiteSolder" you can see two different setup cards for b
 After [Hardware Setup & Wiring](Hardware-Setup-&-Wiring) you have to setup the  parameters of the steppermotor. Note that you have to switch the mechanical switch to **dispense mode** and also switched in the programm 
 to prevent errors during the setup. 
 
-Acceleration and speed have the same value "50" in the sample. They must not be too high, otherwise the spindle would be moved too fast. It's not necessary to move the spindle so fast, because it does not move very far anyway (at most 0.2 mm + 0.001 mm in this example to dispense an amount of solderpaste).
+Acceleration and speed have the same value "50" in the example. They must not be too high, otherwise the spindle would be moved too fast. It's not necessary to move the spindle so fast, because it does not move very far anyway (at most 0.2 mm + 0.001 mm in this example to dispense an amount of solderpaste).
 
-Microsteps should be on 8, to ...
+Microsteps should be on 8, to get the best resolution. Theoretically the smallest possible distance the spindle can move is 0,0004 mm (with a spindle with a slope of 0,635 mm/rev) but the program only accepts values higher than 0,001 mm.
 
 ## Step by step instructions for the dispensing process
 
