@@ -61,6 +61,9 @@ After that you can finally press "Measure XY".
 
 The last calibration step is **"Measure PCB"**. When you click on the button, the camera finds the exact positions of the fiducials you defined in the .pos file of the PCB before.
 
+![fiducials](https://user-images.githubusercontent.com/44228694/52590066-af93e280-2e40-11e9-908e-a89c6c96b951.png)
+
+
 ## Step by step instructions for the dispensing process
 
 is following...
