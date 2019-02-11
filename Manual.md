@@ -39,7 +39,7 @@ The **step angle** of the steppermotor is 1.8 degree.
 ***
 
 
-After you have finished the setup of the motor, there are a few more things you should parameterize in the "Solder Operations". It's important to keep the order here! You need to do these steps everytime when changing the PCB height, put the cartridge back in the device or change the position from the PCB.
+After you have finished the setup of the motor, there are a few more things you should parameterize in the "Solder Operations". It's important to keep the order here! You need to do these steps everytime when changing the PCB height, put the cartridge back in the device after cooling or change the position from the PCB.
 
 In the **"Calibration"** you can find the parameter "Z-Switch height". You need a switch (picture below) with a measured switching point height which makes a "click" when you push it. Type in that measured height in the textbox.
 
@@ -47,7 +47,7 @@ In the **"Calibration"** you can find the parameter "Z-Switch height". You need 
 
 When you click on the button "Measure Z" (with cartridge inserted) you  will be guided through the z-calibration using the switch (place that switch on the PCB and jog the nozzle above it with x-y-movements). After that you will get a value in the textbox "Nozzle to PCB". The "Dispense Parameter" "Offset" specifies the distance between the nozzle and the PCB during dispensing. You can change this value to control the soldering process later.
 
-After that you can click on the button "Measure XY" to calibrate the exact position of the nozzle to get accurate results. Make sure you've done the z-calibration before!!! Otherwise it's possible that the nozzle crashes in the board.
+After that you can click (read the whole paragraph before you do that!) on the button "Measure XY" to calibrate the exact position of the nozzle to get accurate results. **Make sure you've done the z-calibration before!!!** Otherwise it's possible that the nozzle crashes in the board. Before "Measure XY" works, you have to jog the spindle down until the solderpaste comes out. Do this with small movements (Relative coordinates and A-Axis down with positive values) to prevent timeouts and the complete emptying of the cartridge. Then press "Retract" (0,2 mm for example is a good value) to release the pressure. Clean the nozzle with a cloth.
 
 ## Step by step instructions for the dispensing process
 
