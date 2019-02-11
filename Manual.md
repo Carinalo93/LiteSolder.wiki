@@ -51,10 +51,13 @@ After that you can click (read the whole paragraph before you do that!) on the b
 
 ![calibrate nozzle](https://user-images.githubusercontent.com/44228694/52587186-cbe05100-2e39-11e9-9767-02f6d7ae6ec6.png)
 
-As you can see in the picture, the  flow develops through the nozzle. After that the camera detects the exact position of the last point of solderpaste. The values "Nozzle Offset X and Y" indicate the difference between the assumed position and the exact position. For the camera detection you need a good contrast betweeen solderpaste and the test PCB (the copper on the test PCB is a very good contrast to solderpaste and has the same height as the PCB height we used for our tests). For the camera detection you need some filters:
+As you can see in the picture, the  flow develops through the nozzle. After that the camera detects the exact position of the last point of solderpaste. The values "Nozzle Offset X and Y" indicate the difference between the assumed position and the exact position. For the camera detection you need a good contrast betweeen solderpaste and the test PCB (the copper on the test PCB is a very good contrast to solderpaste and has the same height as the PCB height we used for our tests). For the camera detection you need some filters (you just have to configure it once):
 
+![einstellungen kameraerkennung nozzle](https://user-images.githubusercontent.com/44228694/52589011-1bc11700-2e3e-11e9-9c83-17dc011eb43a.jpg)
 
+Press "Add" to add a filter and "Copy Here" to save them. When you want to see which filters you have selected you press "To Display".
 
+After that you can finally press "Measure XY".
 
 ## Step by step instructions for the dispensing process
 
