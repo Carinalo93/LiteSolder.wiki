@@ -23,6 +23,7 @@ to prevent errors during the setup.
 
 
 ### motor setup
+***
 
 
 **Acceleration and speed** have the same value "50" in the example. They must not be too high, otherwise the spindle would be moved too fast. It's not necessary to move the spindle so fast, because it does not move very far anyway (at most 0.2 mm + 0.001 mm in this example to dispense an amount of solderpaste).
