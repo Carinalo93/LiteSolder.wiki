@@ -19,7 +19,7 @@ If you click on the tab "LiteSolder" you can see two different setup cards for b
 ## Setup
 
 After [Hardware Setup & Wiring](Hardware-Setup-&-Wiring) you have to setup the  parameters of the steppermotor first. Note that you have to switch the mechanical switch to **dispense mode** and also switched in the programm 
-to prevent errors during the setup.
+to prevent errors during the setup. Note the you have to press ENTER everytime you type in a value in a textbox!
 
 
 ### Motor Setup
