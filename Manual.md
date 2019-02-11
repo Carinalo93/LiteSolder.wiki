@@ -39,7 +39,7 @@ The **step angle** of the steppermotor is 1.8 degree.
 ***
 
 
-After you have finished the setup of the motor, there are a few more things you should parameterize in the "Solder Operations". 
+After you have finished the setup of the motor, there are a few more things you should parameterize in the "Solder Operations". It's important to keep the order here! You need to do these steps everytime when changing the PCB height, put the cartridge back in the device or change the position from the PCB.
 
 In the **"Calibration"** you can find the parameter "Z-Switch height". You need a switch (picture below) with a measured switching point height which makes a "click" when you push it. Type in that measured height in the textbox.
 
