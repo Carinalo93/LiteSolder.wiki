@@ -22,7 +22,7 @@ After [Hardware Setup & Wiring](Hardware-Setup-&-Wiring) you have to setup the  
 to prevent errors during the setup.
 
 
-#### motor setup
+### motor setup
 
 
 **Acceleration and speed** have the same value "50" in the example. They must not be too high, otherwise the spindle would be moved too fast. It's not necessary to move the spindle so fast, because it does not move very far anyway (at most 0.2 mm + 0.001 mm in this example to dispense an amount of solderpaste).
@@ -33,7 +33,9 @@ The **step angle** of the steppermotor is 1.8 degree.
 
 **Travel per revolution** is 0,635 mm/rev (slope of spindle).
 
-#### dispense setup
+
+### dispense setup
+
 
 After you have finished the setup of the motor, there are a few more things you should parameterize in the "Solder Operations". 
 
