@@ -54,3 +54,7 @@ After that you can click (read the whole paragraph before you do that!) on the b
 is following...
 
 ## Good to know
+
+* You have to press ENTER when you type in a value to a textbox
+* Jogging can be done with shortcuts or by pressing the buttons at the bottom right (with values ​​entered)
+* Z-Calibration only needs to be done once if the PCB height stays the same
