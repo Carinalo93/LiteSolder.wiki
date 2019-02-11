@@ -59,6 +59,8 @@ Press "Add" to add a filter and "Copy Here" to save them. When you want to see w
 
 After that you can finally press "Measure XY".
 
+The last calibration step is **"Measure PCB"**. When you click on the button, the camera finds the exact positions of the fiducials you defined in the .pos file of the PCB before.
+
 ## Step by step instructions for the dispensing process
 
 is following...
