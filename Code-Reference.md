@@ -1,4 +1,8 @@
-Welcome to the code reference for the LiteSolder source code! Here you can find the most important functions that we added to the program. To save and load values, we used implemented functions of the Liteplacer program. When you type in a new value in a textbox and press ENTER, the programm will send it directly to the TinyG and saves it.
+Welcome to the code reference for the LiteSolder source code! Here you can find the most important functions that we added to the program and a list with the actual issues. 
+
+To save and load values, we used implemented functions of the Liteplacer program. 
+
+When you type in a new value in a textbox and press ENTER, the programm will send it directly to the TinyG and saves it.
 
 ## Actual Issues
 
