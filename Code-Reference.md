@@ -25,5 +25,3 @@ This function starts a small dispensing process for the calibration of the exact
 
 This function calibrates the height: z-position when the nozzle is down on the PCB
 
-### public bool GoToComponentLocation_m(double FindTolerance, double MoveTolerance, out double X, out double Y)
-
