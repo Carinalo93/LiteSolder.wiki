@@ -75,9 +75,9 @@ The **first step** is to fill in the textboxes "Speed", "Value", "Retract" and "
 * Retract: distance traveled by the spindle to build up and reduce pressure (> 0,1 mm)
 * Offset: distance between PCB and nozzle (> 0 mm)
 
-**Second step** is the calibration described in "Dispense Setup". If you don't need to calibrate you maybe have to press the retract button once (when the flow is to high). You maybe have to repeat the step "Measure XY" a few times until the flow is constant (vary dispense parameters if needed: more information in [Good to know](#Good-to-know)). 
+**Second step**: Load .gbr file  with pad positions
 
-**Third step**: Load .gbr file  with pad positions
+**Third step** is the calibration described in "Dispense Setup". After mounting the solderpaste cartridge, move the piston down until the noozle starts to ooze. Then click RECTRACT to stop the flow. Its only needed once per mounting a cartridge. You maybe have to repeat the step "Measure XY" a few times until the flow is constant (vary dispense parameters if needed: more information in [Good to know](#Good-to-know)). 
 
 **Fourth step**: Press "Dispense"
 
