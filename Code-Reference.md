@@ -20,3 +20,10 @@ Transfers the coordinates in machine coordinates.
 ### private void MeasureDispenseNozzleXY()
 
 This function starts a small dispensing process for the calibration of the exact nozzle position with the camera.
+
+### private void Z_calibration_button_Click(object sender, EventArgs e)
+
+This function calibrates the height: z-position when the nozzle is down on the PCB
+
+### public bool GoToComponentLocation_m(double FindTolerance, double MoveTolerance, out double X, out double Y)
+
