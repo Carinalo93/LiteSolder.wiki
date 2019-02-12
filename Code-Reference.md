@@ -1,3 +1,12 @@
-The code reference for the LiteSolder source code.
+Welcome to the code reference for the LiteSolder source code! Here you can find the most important functions that we added to the program. To save and load values, we used implemented functions of the Liteplacer program. When you type in a new value in a textbox and press ENTER, the programm will send it directly to the TinyG and saves it.
 
-Only the most important methodes.
+* private void m4place_radioButton_Click(object sender, EventArgs e)
+* private void m4dispense_radioButton_Click(object sender, EventArgs e)
+
+These are the functions which are called to switch the mode by clicking on it in the GUI. The values from the motor setup (textboxes on tab "LiteSolder") will be send to the TinyG.
+
+* private void LoadGBR_Pos()
+
+When this function is called, you can load a .gbr file and the program creates arrays with the pad positions.
+
+* private bool DoSolderpasteDispense(List<PcbPad> PadsOnPcB, double NozToCamX, double NozToCamY)
