@@ -7,6 +7,9 @@ When you type in a new value in a textbox and press ENTER, the programm will sen
 ## Actual Issues
 
 * Residence time of the nozzle above the pad can be adjusted in the source code --> adjustment in the GUI
+* implementing pathfinding algorithm for rectangular shaped pads
+* supports further information from the RS-274X --> improvement of the gbr. file import
+* implementing a reset for the measurement valid checkbox ("Run Job" tab) in the function called by the "Measure PCB" button ("LiteSolder" tab). 
 
 ## Functions
 
