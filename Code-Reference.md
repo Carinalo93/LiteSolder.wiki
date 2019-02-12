@@ -7,6 +7,14 @@ These are the functions which are called to switch the mode by clicking on it in
 
 * private void LoadGBR_Pos()
 
-When this function is called, you can load a .gbr file and the program creates arrays with the pad positions.
+When this function is called, you can load a .gbr file and the program creates a list with the pad positions.
 
 * private bool DoSolderpasteDispense(List<PcbPad> PadsOnPcB, double NozToCamX, double NozToCamY)
+
+This function is called for the dispensing process. It uses the created list with the pad positions and the x- and y-distance from the camera to the nozzle. The coordinates in the list have to be in machine coordinates (available after clicking on "Measure PCB" which calls the next function).
+
+* private bool BuildMachineCoordinateDataDispense_m()
+
+Transfers the coordinates in machine coordinates.
+
+* 
