@@ -2,7 +2,7 @@
 Welcome to the LiteSolder wiki!
 
 
-![litesolder](https://user-images.githubusercontent.com/44228694/52347222-b629f080-2a21-11e9-8768-c68ef8ff4792.png)
+![litesoldersw](https://user-images.githubusercontent.com/44228694/52661079-75d6e080-2f01-11e9-9dfa-1ebb6ae7c87c.png)
 
 LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlacer-DEV) which can dispense solderpaste.
 
