@@ -30,7 +30,7 @@
 
 # Solderpaste
 
-**[Our Recommendation](Our-Recommedation)**
+**[Our Recommendation](Our-Recommendation)**
 
 **[Results](Results)**
 
