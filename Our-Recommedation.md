@@ -1,3 +1,1 @@
-Our test for different types of solderpaste from local shops and internet shops.
-
---> Wie in unserer Wissentschaftlichen Arbeit die Results.
+We can recommend two of three different types of solderpaste. For a nozzle with a diameter of 0.4 mm, a particle size of 25-45μm is recommended. So we choosed the Finepitch-3 (VD90.0320) and the Super-Finepitch-6 (VD90.0315) from this [online-shop](http://www.martin-smt.de/rework/verbrauchs-material/lotpasten.html)
