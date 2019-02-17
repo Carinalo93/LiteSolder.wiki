@@ -10,4 +10,4 @@
 
 Solderpaste Cartrigde --> we suggest to get some suitable solderpaste from your local shops
 
-A lot of M3, M4 and M5 screws, almost short than 20mm. Weve bought a set in local shop.
+A lot of M3, M4 and M5 screws, almost shorter than 20mm. We have bought a set in local shop.
