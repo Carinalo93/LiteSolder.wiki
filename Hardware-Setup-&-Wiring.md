@@ -2,9 +2,11 @@
 
 --> [Outsourced Parts](Outsourced-Parts)
 
+**Description**
 
-**Step by step setup guide**
-The following text gives an advice to assemble the LiteSolder. You will need to print the parts in from the LiteSolder Parts-Link and the Outsourced buyable parts. The video shows how the assembly works. 
+The following text gives an advice to assemble the LiteSolder. The housing of the mechanical switch and futhere parts are printed with a Prusa 3D printer. The CAD file is provided [CAD](https://github.com/Carinalo93/LiteSolder/tree/master/Logo). For the wiring inside we created a PCB which fits exactly in the housing. You can find the eagle file [PCB](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Testplatine_2018-10-17.zip). Instead of using a PCB you can also wire ist yourself with braids.
+
+You will need to print the parts in from the LiteSolder Parts-Link and the Outsourced buyable parts. The [video](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Storyboard1.wmv) shows how the assembly works. 
 
 **Step 1: Disassembly**
 
@@ -44,8 +46,5 @@ This completes the setup! 👍
 ![view3](https://user-images.githubusercontent.com/25740406/52914906-10eb0400-32ce-11e9-9fdd-5a515c50861e.png)
 
 
-**Description**
-
-The housing of the mechanical switch is printed with a Prusa 3D printer. The CAD file is provided [here](link). For the wiring inside we created a PCB which fits exactly in the housing. You can find the eagle file [here](link). Instead of using a PCB you can also wire ist yourself with braids.
 
 
