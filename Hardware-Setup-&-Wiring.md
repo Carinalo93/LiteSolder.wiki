@@ -12,7 +12,7 @@ Disassemble the A-Axis stepper motor and get rid of the groundplate which is hol
 
 **Step 2: Assembly of the plates**
 
-Now we can assemble the new backplate and the new groundplate we have created to hold the extruder unit. To fix the backplate use four M4 Screws and T-Nut-Bricks. Than we can reassemble the A-Axis stepper and the endstop . The unit should look like the picture below.
+Now we can assemble the new upper plate and the new groundplate we have created to hold the extruder unit. To fix the upper plate use four M4 Screws and T-Nut-Bricks. Than we can reassemble the A-Axis stepper and the endstop . The unit should look like the picture below.
 
 ![view1](https://user-images.githubusercontent.com/25740406/52914904-10eb0400-32ce-11e9-879c-172a7d843f37.png)
 
