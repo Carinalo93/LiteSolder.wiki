@@ -2,16 +2,19 @@
 
 --> [Outsourced Parts](Outsourced-Parts)
 
+
 **Step by step setup guide**
 The following text gives an advice to assemble the LiteSolder. You will need to print the parts in from the LiteSolder Parts-Link and the Outsourced buyable parts. The video shows how the assembly works. 
 
 **Step 1: Disassembly**
 
 Disassemble the A-Axis stepper motor and get rid of the groundplate which is holding the A-Axis and the stepper. Now disassemble the A-Axis endstop. Be careful with the screws, we will need them later.
+![view1](https://user-images.githubusercontent.com/25740406/52914904-10eb0400-32ce-11e9-879c-172a7d843f37.png)
 
 **Step 2: Assembly of the plates**
 
 Now we can assemble the new backplate and the new groundplate we have created to hold the extruder unit. To fix the backplate use four M4 Screws and T-Nut-Bricks. Than we can reassemble the A-Axis stepper and the endstop . The unit should look like the picture below.
+![view2](https://user-images.githubusercontent.com/25740406/52914905-10eb0400-32ce-11e9-8dae-44ca79a4eacb.png)
 
 **Step 3: Mounting the extruder**
 
@@ -19,9 +22,12 @@ Were ready to mount the extruder unit at the modified plates. Fix with four scre
 
 YAY!
 
+![view3](https://user-images.githubusercontent.com/25740406/52914906-10eb0400-32ce-11e9-9fdd-5a515c50861e.png)
+
 **Step 4: Electrical Wiring**
 
 Lets assemble the switch for selecting the actual axis. We have created an pcb for to connect the switch and the terminals. But you could also solder the terminals to the switch. Fix the LiteSolder Switch and cut the wires from the A-axis and connect the A-Axis and Extruder-Stepperwires to the switch. Be careful with right poles for each phase.
+
 
 ![img_0272](https://user-images.githubusercontent.com/44228694/52430895-67568680-2b07-11e9-9bde-620391de156c.JPG)
 
