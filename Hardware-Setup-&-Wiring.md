@@ -9,12 +9,13 @@ The following text gives an advice to assemble the LiteSolder. You will need to 
 **Step 1: Disassembly**
 
 Disassemble the A-Axis stepper motor and get rid of the groundplate which is holding the A-Axis and the stepper. Now disassemble the A-Axis endstop. Be careful with the screws, we will need them later.
-![view1](https://user-images.githubusercontent.com/25740406/52914904-10eb0400-32ce-11e9-879c-172a7d843f37.png)
 
 **Step 2: Assembly of the plates**
 
 Now we can assemble the new backplate and the new groundplate we have created to hold the extruder unit. To fix the backplate use four M4 Screws and T-Nut-Bricks. Than we can reassemble the A-Axis stepper and the endstop . The unit should look like the picture below.
-![view2](https://user-images.githubusercontent.com/25740406/52914905-10eb0400-32ce-11e9-8dae-44ca79a4eacb.png)
+
+![view1](https://user-images.githubusercontent.com/25740406/52914904-10eb0400-32ce-11e9-879c-172a7d843f37.png)
+
 
 **Step 3: Mounting the extruder**
 
@@ -22,7 +23,8 @@ Were ready to mount the extruder unit at the modified plates. Fix with four scre
 
 YAY!
 
-![view3](https://user-images.githubusercontent.com/25740406/52914906-10eb0400-32ce-11e9-9fdd-5a515c50861e.png)
+![view2](https://user-images.githubusercontent.com/25740406/52914905-10eb0400-32ce-11e9-8dae-44ca79a4eacb.png)
+
 
 **Step 4: Electrical Wiring**
 
@@ -39,6 +41,7 @@ Were ready!
 Now configure the axis in our LiteSolder Software. Test your parameters before mounting the solderpaste cartridge. 
 This completes the setup! 👍 
 
+![view3](https://user-images.githubusercontent.com/25740406/52914906-10eb0400-32ce-11e9-9fdd-5a515c50861e.png)
 
 
 **Description**
