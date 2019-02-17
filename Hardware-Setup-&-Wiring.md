@@ -19,7 +19,7 @@ Now we can assemble the new upper plate and the new groundplate we have created 
 
 **Step 3: Mounting the extruder**
 
-Were ready to mount the extruder unit at the modified plates. Fix with four screws the upper extruder unit and plug the extruder stepper motor in the upper extruder unit. After it we can fix the motor and lower extruder unit. Take four M2,5x50 screws to complete the extruder. At last we need to plug the railbrick in to the guide rail. You will need some force to plug it in. After it connect the railbrick with the spindel using two M4 screws.
+Were ready to mount the extruder unit at the modified plates. Fix with four screws the upper extruder unit and plug the extruder stepper motor in the upper extruder unit. After it we can fix the motor and lower extruder unit. Take four M2,5x50 screws to complete the extruder. At last we need to plug the guiderail brick in to the guide rail. You will need some force to plug it in. After it connect the guiderail blick with the spindel using two M4 screws.
 
 YAY!
 
