@@ -4,4 +4,8 @@
 
 [1x Stepper Motor: Nema 11 Non-captive, 0,635 mm, 150mm](https://www.omc-stepperonline.com/de/prazisions-linearaktuatoren/nema-11-non-captive-32mm-stapel-0-42a-fuhren-0-635mm-0-025-lange-150mm.html)
 
-[6x Screw Terminals for 2 wires, 2,54mm grid)](https://de.aliexpress.com/item/5-PCS-2-Pin-3Pin-Gerade-Pin-PCB-2-Pin-3-Pin-Screw-Terminal-Block-Anschluss/32949757028.html?albbt=Google_7_shopping&isdl=y&slnk=&albslr=234782499&src=google&acnt=494-037-6276&aff_platform=google&crea=de32949757028&netw=u&plac=&albcp=1705854617&mtctp=&aff_short_key=UneMJZVf&gclid=EAIaIQobChMI3vqf8pHD4AIVjpAYCh3JSQgiEAQYBCABEgJSBfD_BwE&albag=67310370915&albch=shopping&albagn=888888&trgt=296904914040&device=c&gclsrc=aw.ds)
+[6x Screw Terminals for 2 wires, 2,54mm grid](https://de.aliexpress.com/item/5-PCS-2-Pin-3Pin-Gerade-Pin-PCB-2-Pin-3-Pin-Screw-Terminal-Block-Anschluss/32949757028.html?albbt=Google_7_shopping&isdl=y&slnk=&albslr=234782499&src=google&acnt=494-037-6276&aff_platform=google&crea=de32949757028&netw=u&plac=&albcp=1705854617&mtctp=&aff_short_key=UneMJZVf&gclid=EAIaIQobChMI3vqf8pHD4AIVjpAYCh3JSQgiEAQYBCABEgJSBfD_BwE&albag=67310370915&albch=shopping&albagn=888888&trgt=296904914040&device=c&gclsrc=aw.ds)
+
+[4x M2,5x50 Screws for mounting the stepper](https://www.modell-hubschrauber.at/Schrauben-Unterlegscheiben-Muttern/Inbusschrauben/Inbusschrauben-M2-5/Inbusschrauben-M2-5x50-10-Stueck::27743.html)
+
+A lot of M3, M4 and M5 screws, almost short than 20mm. Weve bought a set in local shop.
