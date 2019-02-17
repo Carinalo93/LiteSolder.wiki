@@ -1,5 +1,51 @@
 **Overview of all diy-parts**
---> A List of all parts with links to its .stl and .ipt files.
+--> A List of all parts with links to its .stl, .step and .ipt files.
+
+**Ground Plate** Our recommendation is to cut with lasercutter from a 3mm HDF-plate
+
+[.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Ground_plate.stl)
+[.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Ground_plate.stp)
+[.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Ground_plate.ipt)
+
+**UpperPlate** Our recommendation is to cut with lasercutter from a 3mm HDF-plate
+
+[.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.stl)
+[.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.stp)
+[.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.ipt)
+
+**Switch Housing** 
+
+[.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Switch_Housing.stl)
+[.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Switch_Housing.stp)
+[.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Switch_Housing.ipt)
+
+**Lower Unit** 
+
+[.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Lower_Unit.stl)
+[.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Lower_Unit.stp)
+[.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Lower_Unit.ipt)
+
+**Upper Unit** 
+
+[.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_Unit.stl)
+[.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_Unit.stp)
+[.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_Unit.ipt)
+
+**Guide Rail** 
+
+[.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Guide_Rail.stl)
+[.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Guide_Rail.stp)
+[.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Guide_Rail.ipt)
+
+**X-Endstop** 
+
+[.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/X-Endstop.stl)
+[.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/X-Endstop.stp)
+[.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/X-Endstop.ipt)
+
+
+
+
 
 
  * **[mechanical switch](mechanical-switch)** to use one motor driver for two motors (driver of axis a for place and dispense mode)
