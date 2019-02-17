@@ -22,6 +22,9 @@ Afterwards we tried to dispense solderpaste (super Fine-Pitch 6) on a BGA81 foot
 
 ![ergebnis bga 81](https://user-images.githubusercontent.com/44228694/52916799-34b94480-32e4-11e9-8348-f6fc9f721303.png)
 
+**Limitations**
 
-
+* only round pads
+* only one size of the solderpaste dot
+* pads smaller than BGA81 footprints are difficult to dispense
 
