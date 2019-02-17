@@ -8,4 +8,6 @@
 
 [4x M2,5x50 Screws for mounting the stepper](https://www.modell-hubschrauber.at/Schrauben-Unterlegscheiben-Muttern/Inbusschrauben/Inbusschrauben-M2-5/Inbusschrauben-M2-5x50-10-Stueck::27743.html)
 
+Solderpaste Cartrigde --> we suggest to get some suitable solderpaste from your local shops
+
 A lot of M3, M4 and M5 screws, almost short than 20mm. Weve bought a set in local shop.
