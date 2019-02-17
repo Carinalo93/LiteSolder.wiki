@@ -7,7 +7,7 @@
 [.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Ground_plate.stp)
 [.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Ground_plate.ipt)
 
-**UpperPlate** Our recommendation is to cut with lasercutter from a 3mm HDF-plate
+**Upper Plate** Our recommendation is to cut with lasercutter from a 3mm HDF-plate
 
 [.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.stl)
 [.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.stp)
@@ -44,9 +44,17 @@
 [.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/X-Endstop.ipt)
 
 
+**T-Brick** 
+
+[.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/T-Brick.stl)
+[.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/T-Brick.stp)
+[.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/T-Brick.ipt)
 
 
 
+
+
+Futher ideas for structure:
 
  * **[mechanical switch](mechanical-switch)** to use one motor driver for two motors (driver of axis a for place and dispense mode)
  * **[applicator](applicator)** to insert the dispense nozzle
