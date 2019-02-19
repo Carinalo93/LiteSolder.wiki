@@ -28,7 +28,5 @@ You can find all the parts which are needed for the LiteSolder in the Hardware s
 
 The Software from LitePlacer has been extended with some functions which you can find in the Code Reference. The [Installation](Installation) is also described in the software section. In an extensive Manual all functions and the setup  of the software are described.
 
- * Solderpaste
 
-...
 
