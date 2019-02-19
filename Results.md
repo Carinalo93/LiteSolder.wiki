@@ -2,6 +2,8 @@ What is possible with the LiteSolder extension?
 
 Read our paper about "Integration eines Lotpasten-Extruders in ein bestehendes System: Untersuchung der Extrusions- und Verlöteigenschaften" written in german. You can download it [here]().
 
+The best solderpaste in our test was the SuperFinePitch-6 for small footprints and FinePitch-3 for footprints >= 0603(Imperial).
+
 We choosed three types of solderpaste for our tests: 
 
 ![lotpasten](https://user-images.githubusercontent.com/44228694/52916662-af816000-32e2-11e9-97d6-f06e17f9bf7a.jpg)
