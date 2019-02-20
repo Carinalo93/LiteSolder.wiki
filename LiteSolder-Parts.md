@@ -1,19 +1,24 @@
 **Overview of all diy-parts**
---> A List of all parts with links to its .stl, .step and .ipt files.
 
-**Ground Plate** Our recommendation is to cut with lasercutter from a 3mm HDF-plate
+Here you can find a list of all diy-parts with links to its .stl, .step and .ipt files.
+
+**Ground Plate** 
+
+Our recommendation is to cut it out with a lasercutter from a 3 mm HDF-plate.
 
 [.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Ground_plate.stl)
 [.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Ground_plate.stp)
 [.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Ground_plate.ipt)
 
-**Upper Plate** Our recommendation is to cut with lasercutter from a 3mm HDF-plate
+**Upper Plate** 
 
 [.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.stl)
 [.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.stp)
 [.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.ipt)
 
 **Switch Housing** 
+
+Our recommendation is to print it with a Prusa-3D-printer.
 
 [.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Switch_Housing.stl)
 [.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Switch_Housing.stp)
