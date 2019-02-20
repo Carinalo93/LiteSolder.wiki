@@ -24,7 +24,7 @@ Our recommendation is to print it with a Prusa-3D-printer.
 [.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Switch_Housing.stp)
 [.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Switch_Housing.ipt)
 
-### Switch Wiring PCB
+### Switch Wiring (PCB)
 
 You can find the eagle file [here](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Testplatine_2018-10-17.zip).
 
