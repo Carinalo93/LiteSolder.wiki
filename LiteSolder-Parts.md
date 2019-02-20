@@ -12,13 +12,14 @@ Our recommendation is to cut it out with a lasercutter from a 3 mm HDF-plate.
 
 ### Upper Plate 
 
+Our recommendation is to print it with a Prusa-3D-printer.
+
 [.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.stl)
 [.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.stp)
 [.ipt](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Upper_plate.ipt)
 
 ### Switch Housing
 
-Our recommendation is to print it with a Prusa-3D-printer.
 
 [.stl](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Switch_Housing.stl)
 [.step](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Switch_Housing.stp)
