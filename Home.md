@@ -33,7 +33,7 @@ The Software of LitePlacer has been extended with some functions which you can f
 We did some tests to find out how good our machine is working with different types of solderpaste and you can find the results and also the limitations in the solderpaste section. If you don't want to read it all, you can also have a look on our recommendation page to find a suitable solderpaste.
 
 
-We hope that you like LiteSolder and that the idea will be further improved with your help! - LiteSolder is free and open-source! - Take your ideas and make LiteSolder better than before. You're welcome!
+**We hope that you like LiteSolder and that the idea will be further improved with your help! - LiteSolder is free and open-source! - Take your ideas and make LiteSolder better than before. You're welcome!**
 
 
 
