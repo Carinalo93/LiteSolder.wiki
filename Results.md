@@ -1,6 +1,6 @@
 What is possible with the LiteSolder extension?
 
-Read our paper about "Integration eines Lotpasten-Extruders in ein bestehendes System: Untersuchung der Extrusions- und Verlöteigenschaften" written in german. You can download it [here](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Wissenschaftliche-Ausarbeitung---LiteSolder.pdf).
+Read our paper about "Integration eines Lotpasten-Extruders in ein bestehendes System: Untersuchung der Extrusions- und Verlöteigenschaften" written in german. You can download it [here](https://github.com/Carinalo93/LiteSolder/blob/master/Logo/Wissenschaftliche-Ausarbeitung-LiteSolder.pdf).
 
 The best solderpaste in our test was the SuperFinePitch-6 for small footprints and FinePitch-3 for footprints >= 0603(Imperial).
 
