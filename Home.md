@@ -7,7 +7,7 @@ Welcome to the LiteSolder wiki!
 LiteSolder is an extension to [LitePlacer](https://github.com/jkuusama/LitePlacer-DEV) which can dispense solderpaste.
 
 ## Features
- * Automatically dispense solderpaste on rectangle and circular PCB pads
+ * Automatically dispense solderpaste on rectangular and circular PCB pads
  * GUI of LitePlacer now has an additional mode for dispensing solderpaste (motor setup for dispensing mode)
  * Dispensing solderpaste works with 15 cm spindle, 5 cm³ standard cartridge and steppermotor
  * Toggle between solder and place mode with a switch - no additional driver needed
