@@ -35,7 +35,8 @@
 **[Results](Results)**
 
 # Contributors
-**[Interreg Project - FH Kiel](Contributors)**
+**[Interreg MakerStartups
+Fachhochschule Kiel](Contributors)**
 
 
 
