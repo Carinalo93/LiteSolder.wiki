@@ -34,6 +34,8 @@
 
 **[Results](Results)**
 
+# Contributors
+**[InterregProject & Fachhochschule Kiel](Contributors)**
 
 
 
